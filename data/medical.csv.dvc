@@ -1,0 +1,5 @@
+outs:
+- md5: 0cc40aa36f66c95bacb27861c01878bd
+  size: 25104
+  hash: md5
+  path: medical.csv
