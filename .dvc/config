@@ -2,5 +2,3 @@
     remote = azure-remote
 ['remote "azure-remote"']
     url = azure://mlops
-    account_name = mlopsstorageacc
-    sas_token = sv=2024-11-04&ss=b&srt=sco&sp=rwdlaciytfx&se=2026-02-26T19:35:05Z&st=2026-02-23T11:20:05Z&spr=https&sig=K1C2svAIizbaG7DDAwqLxdW5%2BEd55a6eIGHzCZgUasI%3D
